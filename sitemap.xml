@@ -1,6 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fugatattoo.pages.dev/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://fugatattoo.pages.dev/privacidad.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://fugatattoo.pages.dev/aviso-legal.html</loc><lastmod>2026-12-15</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://fugatattoo.pages.dev/</loc><lastmod>2026-12-17</lastmod>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/aroa-v2-720.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/tarjeta-regalo-v3-709.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/lirios-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/personaje-anime-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/perro-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/hello-kitty-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/ponyo-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/pez-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/medusa-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/bellota-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/craneo-flores-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/yin-yang-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/boss-baby-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/retrato-perro-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/geminis-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/personaje-manga-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/caracola-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/hibisco-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/olas-pareja-960.webp</image:loc></image:image>
+    <image:image><image:loc>https://fugatattoo.pages.dev/img/figuras-estrella-960.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://fugatattoo.pages.dev/privacidad.html</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://fugatattoo.pages.dev/aviso-legal.html</loc><lastmod>2026-12-17</lastmod></url>
 </urlset>

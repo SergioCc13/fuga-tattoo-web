@@ -3,6 +3,8 @@
 "use strict";
 const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const FINE=matchMedia("(hover:hover) and (pointer:fine)").matches;
+/* Lo que no hace falta para pintar la página se prepara después de cargarla, cuando el navegador está libre */
+const later=fn=>{const go=()=>("requestIdleCallback" in window?requestIdleCallback(fn,{timeout:1500}):setTimeout(fn,200));if(document.readyState==="complete")go();else addEventListener("load",go,{once:true})};
 const seen=(els,cb,opt)=>{if(!("IntersectionObserver" in window)){els.forEach(cb);return}
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cb(e.target);io.unobserve(e.target)}}),opt||{threshold:.3});els.forEach(el=>io.observe(el));return io};
 
@@ -58,11 +60,11 @@ if(g){
     g.classList.add("fxpre");
     seen([g],el=>{el.classList.remove("fxpre");el.classList.add("fxdeal");el.addEventListener("animationend",()=>el.classList.remove("fxdeal"),{once:true})},{threshold:.35});
     /* purpurina: textura de destellos generada aquí (sin archivos externos) */
-    const c=document.createElement("canvas");c.width=c.height=240;const x=c.getContext("2d");
+    later(()=>{const c=document.createElement("canvas");c.width=c.height=240;const x=c.getContext("2d");
     for(let i=0;i<420;i++){const px=Math.random()*240,py=Math.random()*240,r=Math.random()<.12?2.2:Math.random()*1.1+.3,a=Math.random()*.8+.2;
       x.fillStyle=`hsla(${[330,45,185,270][i%4]},100%,${75+Math.random()*25}%,${a})`;x.beginPath();x.arc(px,py,r,0,7);x.fill();
       if(r>2){x.fillRect(px-5,py-.4,10,.8);x.fillRect(px-.4,py-5,.8,10)}}
-    g.style.setProperty("--glit",`url(${c.toDataURL()})`);
+    g.style.setProperty("--glit",`url(${c.toDataURL()})`)});
     /* inclinación con muelle: rebota un poco al soltar y flota suave cuando nadie la toca */
     let rx=0,ry=0,vx=0,vy=0,tx=0,ty=0,hover=false,vis=false,raf=0,mx=.5,my=.3;
     const tick=t=>{raf=0;if(!vis)return;
@@ -83,7 +85,7 @@ if(g){
 
 /* 4. Velos de luz neón detrás del título (WebGL, se pausa fuera de pantalla) */
 const hero=document.querySelector(".hero");
-if(hero&&!RM){
+if(hero&&!RM)later(()=>{
   const c=document.createElement("canvas");c.className="fxveil";c.setAttribute("aria-hidden","true");
   const gl=c.getContext("webgl",{alpha:false,antialias:false,depth:false,powerPreference:"low-power"});
   if(gl){
@@ -104,7 +106,7 @@ if(hero&&!RM){
       requestAnimationFrame(t=>{loop(t);c.classList.add("on")});
     }
   }
-}
+});
 /* 5. Foto de Aroa: la trama de puntos se disuelve al entrar en pantalla */
 const pt=document.querySelector(".portrait");
 if(pt&&!RM){pt.classList.add("fxht");seen([pt],el=>el.classList.add("fxin"),{threshold:.35})}

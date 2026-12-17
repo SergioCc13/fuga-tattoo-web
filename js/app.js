@@ -45,7 +45,7 @@ function renderChips(){
 }
 function renderGrid(){
   const list=WORK.filter(w=>cur==="all"||w.s===cur);
-  grid.innerHTML=list.map((w,i)=>`<figure class="tile"><button type="button" class="zoom" data-f="${w.f}" data-t="${w.t}" aria-label="Ver en grande: ${w.t}"><img src="img/${w.f}-480.webp" srcset="img/${w.f}-480.webp 480w, img/${w.f}-960.webp 960w" sizes="(max-width:600px) 72vw, 300px" width="480" height="640" alt="Tatuaje: ${w.t}" ${i<3?"":"loading=\"lazy\" "}decoding="async"></button><figcaption><b>${w.t}</b><span>${byId[w.s].n}</span></figcaption></figure>`).join("");
+  grid.innerHTML=list.map(w=>`<figure class="tile"><button type="button" class="zoom" data-f="${w.f}" data-t="${w.t}" aria-label="Ver en grande: ${w.t}"><img src="img/${w.f}-480.webp" srcset="img/${w.f}-480.webp 480w, img/${w.f}-960.webp 960w" sizes="(max-width:600px) 64vw, 296px" width="480" height="640" alt="Tatuaje: ${w.t}" loading="lazy" decoding="async"></button><figcaption><b>${w.t}</b><span>${byId[w.s].n}</span></figcaption></figure>`).join("");
 }
 chips.addEventListener("click",e=>{
   const b=e.target.closest("[data-f]");if(!b)return;

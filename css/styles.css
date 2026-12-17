@@ -298,3 +298,6 @@ html.fx-open::view-transition-image-pair(fxzoom){animation:fxunarch .45s cubic-b
 html.fx-close::view-transition-image-pair(fxzoom){animation:fxarch .45s cubic-bezier(.2,.8,.2,1) both}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
 @media (prefers-reduced-motion:reduce){.fxneon::before{--fxa:360deg!important;transition:none;animation:none}.portrait.fxht::after{display:none}.fxw{opacity:1;filter:none;transform:none;transition:none}.fxline path{stroke-dashoffset:0;transition:none}.tile.inkwait img{clip-path:none;filter:none}.gpic{transform:rotate(-2.5deg)!important}.gflip{transition:none}.nav::after{display:none}.fxveil{transition:none}}
+/* Logo del inicio como <img> con varios tamaños: ocupa el mismo hueco que tenía dentro del SVG (x70 y10 460×580 de 600×600) */
+.figlogo{position:absolute;inset:0;margin:auto;height:100%;max-width:100%;aspect-ratio:1/1;pointer-events:none}
+.figlogo img{position:absolute;left:11.6667%;top:1.6667%;width:76.6667%;height:96.6667%;object-fit:contain}

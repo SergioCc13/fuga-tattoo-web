@@ -23,10 +23,11 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/PirataOne-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="img/logo-920.webp" as="image" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" type="image/webp" href="img/logo-920.webp" imagesrcset="img/logo-480.webp 480w, img/logo-640.webp 640w, img/logo-920.webp 920w" imagesizes="(max-width:640px) 254px, 400px" fetchpriority="high">
 <link rel="stylesheet" href="css/styles.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"TattooParlor","name":"Fuga Tattoo","alternateName":"Aroa Tattoo","url":"https://fugatattoo.pages.dev/","image":"https://fugatattoo.pages.dev/img/og-fuga-tattoo-1200.jpg","logo":"https://fugatattoo.pages.dev/img/logo-920.webp","description":"Tatuajes de anime, color, línea fina y microrrealismo por Aroa, en Tarragona. Cita por la web o Instagram.","sameAs":["https://www.instagram.com/fuga.tattoo_/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TattooParlor","name":"Fuga Tattoo","alternateName":"Aroa Tattoo","url":"https://fugatattoo.pages.dev/","image":"https://fugatattoo.pages.dev/img/og-fuga-tattoo-1200.jpg","logo":"https://fugatattoo.pages.dev/img/logo-920.webp","description":"Tatuajes de anime, color, línea fina y microrrealismo por Aroa, en Tarragona. Cita por la web o Instagram.","address":{"@type":"PostalAddress","addressLocality":"Tarragona","addressRegion":"Cataluña","addressCountry":"ES"},"areaServed":{"@type":"City","name":"Tarragona"},"knowsAbout":["Tatuajes de anime y manga","Tatuajes fineline","Microrrealismo","Retratos de mascotas","Tatuajes a color"],"sameAs":["https://www.instagram.com/fuga.tattoo_/"]}</script>
 </head>
 <body>
 <nav class="nav" aria-label="Principal"><div class="wrap">
@@ -71,9 +72,9 @@
       <g style="stroke:var(--pink)" stroke-width="3" opacity=".35">
         <line x1="300" y1="270" x2="40" y2="40"/><line x1="300" y1="270" x2="560" y2="40"/><line x1="300" y1="270" x2="20" y2="300"/><line x1="300" y1="270" x2="580" y2="300"/>
       </g>
-      <!-- logo de Aroa -->
-      <image href="img/logo-920.webp" x="70" y="10" width="460" height="580" preserveAspectRatio="xMidYMid meet"/>
     </svg>
+    <!-- logo de Aroa: misma posición que en el dibujo, pero con tamaños según la pantalla -->
+    <div class="figlogo"><img src="img/logo-920.webp" srcset="img/logo-480.webp 480w, img/logo-640.webp 640w, img/logo-920.webp 920w" sizes="(max-width:640px) 254px, 400px" width="920" height="1265" alt="" fetchpriority="high" decoding="async"></div>
   </div>
 </div></header>
 
@@ -106,7 +107,7 @@
 </div></section>
 
 <section class="band gift" id="regalo" aria-labelledby="gt-t"><div class="wrap gwrap">
-  <figure class="gcard"><div class="gpic"><img src="img/tarjeta-regalo-v3-709.webp" width="709" height="996" alt="Tarjeta regalo de Fuga Tattoo, dibujada por Aroa" loading="lazy" decoding="async"><span class="gval" id="gval" aria-hidden="true"></span></div></figure>
+  <figure class="gcard"><div class="gpic"><img src="img/tarjeta-regalo-v3-709.webp" srcset="img/tarjeta-regalo-v3-480.webp 480w, img/tarjeta-regalo-v3-709.webp 709w" sizes="(max-width:599px) 240px, (max-width:999px) 340px, 470px" width="709" height="996" alt="Tarjeta regalo de Fuga Tattoo, dibujada por Aroa" loading="lazy" decoding="async"><span class="gval" id="gval" aria-hidden="true"></span></div></figure>
   <div>
     <h2 id="gt-t">Tarjeta regalo</h2>
     <p class="lead mt16">¿Se acerca la fecha de alguien importante y no sabes qué regalar? ¡Déjamelo a mí!</p>
